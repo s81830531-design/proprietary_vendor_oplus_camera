@@ -11,6 +11,13 @@ Check out this repository at `vendor/oplus/camera` and inherit
 required to fetch the APK, JAR and shared library files. The stock camera APK
 remains presigned.
 
+KTM integration also needs the `vendor/oneplus/ktm` Soong namespace to
+import `vendor/oplus/camera`, because the vendor long-exposure blob depends
+on `libktm_long_exposure_guard`. For a generated vendor tree, add this import
+to the device extraction configuration so it survives regeneration. The
+`compat/` module names must be defined only once in the build. Existing
+copies under `hardware/oplus` need to be consolidated by the integrator.
+
 The target ROM must provide the required camera HAL, vendor libraries, OPlus
 framework interfaces, framework compatibility, permissions and SELinux policy.
 ROM-specific changes are the responsibility of the target ROM maintainer.
@@ -49,9 +56,11 @@ The hardware configuration reproduces the current `enableAsciiLogging=1`.
 
 ## Status and attribution
 
-This is a KTM-specific port in preparation. Android builds, SELinux policy
-compilation and device runtime have not been verified for this standalone
-checkout or its newly generated long-exposure blob. The repository includes
+This is a KTM-specific port in preparation. The camera APK and the gallery bridge, offline metadata, long exposure, EIS
+and APS metadata modules were built successfully with uwuAOSP 17.0.183 for
+KTM (cp2a user), using the namespace and duplicate-module integration described
+above. A full ROM build, SELinux policy compilation, and device runtime testing
+of this standalone checkout and its generated long-exposure blob remain pending. The repository includes
 proprietary OnePlus/OPlus APKs, libraries and resources. Preserve their original
 provenance and review redistribution permissions before publication. Existing
 source copyright and license notices remain applicable.
