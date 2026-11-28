@@ -1,0 +1,795 @@
+soong_namespace {
+}
+
+
+android_app_import {
+    name: "OplusCamera",
+    overrides: ["Camera2"],
+    apk: "prebuilt/system_ext/priv-app/OplusCamera/OplusCamera.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+
+android_app_import {
+    name: "OplusAppPlatform",
+    apk: "prebuilt/system_ext/priv-app/OplusAppPlatform/OplusAppPlatform.apk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAPSClient_cmd_jni",
+    stem: "libAPSClient-cmd-jni",
+    srcs: ["prebuilt/product/lib64/libAPSClient-cmd-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAPSClient_jni",
+    stem: "libAPSClient-jni",
+    srcs: ["prebuilt/product/lib64/libAPSClient-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAncFilter_jni",
+    stem: "libAncFilter_jni",
+    srcs: ["prebuilt/product/lib64/libAncFilter_jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAncHumBokeh_jni",
+    stem: "libAncHumBokeh-jni",
+    srcs: ["prebuilt/product/lib64/libAncHumBokeh-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAncHumanDoubleExposure_jni",
+    stem: "libAncHumanDoubleExposure-jni",
+    srcs: ["prebuilt/product/lib64/libAncHumanDoubleExposure-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAncHumanRetain_jni_v2",
+    stem: "libAncHumanRetain-jni_v2",
+    srcs: ["prebuilt/product/lib64/libAncHumanRetain-jni_v2.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAncHumanSegFigureFusion_jni",
+    stem: "libAncHumanSegFigureFusion-jni",
+    srcs: ["prebuilt/product/lib64/libAncHumanSegFigureFusion-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAncHumanVideo_jni",
+    stem: "libAncHumanVideo-jni",
+    srcs: ["prebuilt/product/lib64/libAncHumanVideo-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libApsFaceBeautyPreviewProductJni",
+    stem: "libApsFaceBeautyPreviewProductJni",
+    srcs: ["prebuilt/product/lib64/libApsFaceBeautyPreviewProductJni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAvatarEngineRender",
+    stem: "libAvatarEngineRender",
+    srcs: ["prebuilt/product/lib64/libAvatarEngineRender.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAvatarEngineRenderNative",
+    stem: "libAvatarEngineRenderNative",
+    srcs: ["prebuilt/product/lib64/libAvatarEngineRenderNative.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libCombineLut",
+    stem: "libCombineLut",
+    srcs: ["prebuilt/product/lib64/libCombineLut.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libCombineLutJni",
+    stem: "libCombineLutJni",
+    srcs: ["prebuilt/product/lib64/libCombineLutJni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libFileExtender_jni",
+    stem: "libFileExtender-jni",
+    srcs: ["prebuilt/product/lib64/libFileExtender-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libOplusBlurPreviewJNI",
+    stem: "libOplusBlurPreviewJNI",
+    srcs: ["prebuilt/product/lib64/libOplusBlurPreviewJNI.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libOplusStringJNI",
+    stem: "libOplusStringJNI",
+    srcs: ["prebuilt/product/lib64/libOplusStringJNI.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libOplusStringJNI_extension_oplus",
+    stem: "libOplusStringJNI-extension.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libOplusStringJNI-extension.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libsuperNight_oplus",
+    stem: "libsuperNight.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libsuperNight.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libAPSClient_cmd_jni_extension_oplus",
+    stem: "libAPSClient-cmd-jni-extension.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libAPSClient-cmd-jni-extension.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libapssuspend_jni_oplus",
+    stem: "libapssuspend-jni.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libapssuspend-jni.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libbinauralrenderer_wrapper_qti",
+    stem: "libbinauralrenderer_wrapper.qti",
+    srcs: ["prebuilt/system_ext/lib64/libbinauralrenderer_wrapper.qti.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libhoaeffects_qti",
+    stem: "libhoaeffects.qti",
+    srcs: ["prebuilt/system_ext/lib64/libhoaeffects.qti.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libsatellite_audio_jni_oplus",
+    stem: "libsatellite_audio_jni.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libsatellite_audio_jni.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libortc_so_oplus",
+    stem: "libortc_so.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libortc_so.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libsoundtouch_oplus",
+    stem: "libsoundtouch.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libsoundtouch.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libsoundtouch_jni_oplus",
+    stem: "libsoundtouch_jni.oplus",
+    srcs: ["prebuilt/system_ext/lib64/libsoundtouch_jni.oplus.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libhoaeffects_csim",
+    stem: "libhoaeffects_csim",
+    srcs: ["prebuilt/system_ext/lib64/libhoaeffects_csim.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libvr_amb_engine",
+    stem: "libvr_amb_engine",
+    srcs: ["prebuilt/system_ext/lib64/libvr_amb_engine.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libSuperTextWrapper",
+    stem: "libSuperTextWrapper",
+    srcs: ["prebuilt/product/lib64/libSuperTextWrapper.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libXDocProcessSDK_jni",
+    stem: "libXDocProcessSDK-jni",
+    srcs: ["prebuilt/product/lib64/libXDocProcessSDK-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libXDocProcessSDK",
+    stem: "libXDocProcessSDK",
+    srcs: ["prebuilt/product/lib64/libXDocProcessSDK.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libYTCommon",
+    stem: "libYTCommon",
+    srcs: ["prebuilt/product/lib64/libYTCommon.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libarcsoft_wideselfie",
+    stem: "libarcsoft_wideselfie",
+    srcs: ["prebuilt/product/lib64/libarcsoft_wideselfie.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libarcsoft_panorama_burstcapture",
+    stem: "libarcsoft_panorama_burstcapture",
+    srcs: ["prebuilt/product/lib64/libarcsoft_panorama_burstcapture.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libjni_burstpmk",
+    stem: "libjni_burstpmk",
+    srcs: ["prebuilt/product/lib64/libjni_burstpmk.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libextendfile",
+    stem: "libextendfile",
+    srcs: ["prebuilt/product/lib64/libextendfile.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libjni_wideselfie",
+    stem: "libjni_wideselfie",
+    srcs: ["prebuilt/product/lib64/libjni_wideselfie.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libjnisingleblur_api",
+    stem: "libjnisingleblur_api",
+    srcs: ["prebuilt/product/lib64/libjnisingleblur_api.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libjnistblur_api",
+    stem: "libjnistblur_api",
+    srcs: ["prebuilt/product/lib64/libjnistblur_api.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libmpbase",
+    stem: "libmpbase",
+    srcs: ["prebuilt/product/lib64/libmpbase.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libsingle_camera_bokeh_native",
+    stem: "libsingle_camera_bokeh_native",
+    srcs: ["prebuilt/product/lib64/libsingle_camera_bokeh_native.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libsingle_camera_bokeh2_native",
+    stem: "libsingle_camera_bokeh2_native",
+    srcs: ["prebuilt/product/lib64/libsingle_camera_bokeh2_native.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libst_mobile",
+    stem: "libst_mobile",
+    srcs: ["prebuilt/product/lib64/libst_mobile.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libst_sticker_jni",
+    stem: "libst_sticker_jni",
+    srcs: ["prebuilt/product/lib64/libst_sticker_jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libHdrTransform_platform_jni",
+    stem: "libHdrTransform-platform-jni",
+    srcs: ["prebuilt/product/lib64/libHdrTransform-platform-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_odm_libOplusSecurity",
+    stem: "libOplusSecurity",
+    srcs: ["prebuilt/odm/lib64/libOplusSecurity.so"],
+    device_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libAPSClient_alog_jni",
+    stem: "libAPSClient-alog-jni",
+    srcs: ["prebuilt/product/lib64/libAPSClient-alog-jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libpenguin",
+    stem: "libpenguin",
+    srcs: ["prebuilt/system_ext/lib64/libpenguin.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libHeifEncoderWrapper",
+    stem: "libHeifEncoderWrapper",
+    srcs: ["prebuilt/system_ext/lib64/libHeifEncoderWrapper.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libNativeWinBuffExchange",
+    stem: "libNativeWinBuffExchange",
+    srcs: ["prebuilt/system_ext/lib64/libNativeWinBuffExchange.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_liboplusheifwriter",
+    stem: "liboplusheifwriter",
+    srcs: ["prebuilt/system_ext/lib64/liboplusheifwriter.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libApsSuperEISPreviewJni",
+    stem: "libApsSuperEISPreviewJni",
+    srcs: ["prebuilt/product/lib64/libApsSuperEISPreviewJni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_libMsEffectSdk",
+    stem: "libMsEffectSdk",
+    srcs: ["prebuilt/product/lib64/libMsEffectSdk.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_product_liblivephoto_frc_jni",
+    stem: "liblivephoto.frc.jni",
+    srcs: ["prebuilt/product/lib64/liblivephoto.frc.jni.so"],
+    product_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_odm_libfusioninterpolation_arcsoft",
+    stem: "libfusioninterpolation.arcsoft",
+    srcs: ["prebuilt/odm/lib64/libfusioninterpolation.arcsoft.so"],
+    device_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_libbsproxy",
+    stem: "libbsproxy",
+    srcs: ["prebuilt/system_ext/lib64/libbsproxy.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_liboplus_uah_client",
+    stem: "liboplus-uah-client",
+    srcs: ["prebuilt/system_ext/lib64/liboplus-uah-client.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+
+cc_prebuilt_library_shared {
+    name: "oplus_camera_system_ext_vendor_oplus_hardware_cameraMDM_1_0",
+    stem: "vendor.oplus.hardware.cameraMDM@1.0",
+    srcs: ["prebuilt/system_ext/lib64/vendor.oplus.hardware.cameraMDM@1.0.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+// OPlus Camera APS HEIF buffer exchange helper.
+cc_prebuilt_library_shared {
+    name: "ktm_oplus_camera_heifwinbuf_jni",
+    stem: "libHeifWinBufExchg-jni",
+    srcs: ["prebuilt/system_ext/lib64/libHeifWinBufExchg-jni.so"],
+    system_ext_specific: true,
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}

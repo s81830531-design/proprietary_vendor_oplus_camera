@@ -1,0 +1,8 @@
+cc_library_shared {
+    name: "libktm_long_exposure_guard",
+    device_specific: true,
+    compile_multilib: "64",
+    srcs: ["long-exposure-guard.cpp"],
+    shared_libs: ["libdl", "liblog"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<exceptions>
+    <!-- Stock Camera does not attach a read URI grant to its explicit REVIEW intent.
+         These runtime grants let the bridge delegate the one selected media URI. -->
+    <exception package="com.coloros.gallery3d">
+        <permission name="android.permission.READ_MEDIA_IMAGES" fixed="false"/>
+        <permission name="android.permission.READ_MEDIA_VIDEO" fixed="false"/>
+    </exception>
+</exceptions>

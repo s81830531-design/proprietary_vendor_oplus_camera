@@ -1,0 +1,10 @@
+/odm/lib64/libktm_long_exposure_guard\.so    u:object_r:same_process_hal_file:s0
+
+# KTM round 3: exact DSP payloads read by the in-process camera FastRPC client.
+# These are DSP binaries, not ARM64 dlopen libraries; no new module is installed.
+/odm/lib/rfsa/adsp/libQnnHtpV79Skel\.so    u:object_r:same_process_hal_file:s0
+/odm/lib/rfsa/adsp/libarc_htp_driver_skel\.so    u:object_r:same_process_hal_file:s0
+
+# KTM round 4: exact DSP payloads denied in beauty/portrait and long-exposure logs.
+/odm/lib/rfsa/adsp/libQnnHtpV79\.so    u:object_r:same_process_hal_file:s0
+/odm/lib/rfsa/adsp/libarc_gk_pt_hvx_skel\.so    u:object_r:same_process_hal_file:s0

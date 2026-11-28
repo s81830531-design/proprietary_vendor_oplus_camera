@@ -1,0 +1,5 @@
+# KTM round 3 build correction: DSP directory enumeration only.
+# Direct file access is forbidden by the platform coredomain/vendor neverallow.
+# Do not add adsprpcd_file:file permissions or suppress the neverallow.
+# The two exact RFSA payload labels are kept separately in file_contexts.
+allow oplus_camera_capture_client adsprpcd_file:dir { getattr open read search };

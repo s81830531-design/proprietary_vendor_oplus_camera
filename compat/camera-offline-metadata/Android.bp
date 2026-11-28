@@ -1,0 +1,9 @@
+cc_library_shared {
+    name: "libktm_offline_metadata_fix",
+    vendor: true,
+    compile_multilib: "64",
+    srcs: ["map-metadata.cpp"],
+    shared_libs: ["liblog"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+    cpp_std: "c++17",
+}

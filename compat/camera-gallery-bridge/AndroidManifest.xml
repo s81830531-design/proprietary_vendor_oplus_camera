@@ -1,0 +1,36 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.coloros.gallery3d">
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="image/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="video/*" />
+        </intent>
+    </queries>
+    <application android:label="相机相册转接" android:allowBackup="false"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <!-- Camera reads ApplicationInfo.metaData without a null check. -->
+        <meta-data android:name="isSupportAIIDPhoto" android:value="false" />
+        <meta-data android:name="isSupportBlurEdit" android:value="false" />
+        <meta-data android:name="isSupportEarlyStart" android:value="false" />
+        <meta-data android:name="isSupportMediaInfoInsert" android:value="false" />
+        <meta-data android:name="isSupportProXdrSwitch" android:value="false" />
+        <meta-data android:name="isSupportQuickPhoto" android:value="false" />
+        <meta-data android:name="isSupportSeamlessTransition" android:value="false" />
+        <meta-data android:name="isSupportWatermarkEdit" android:value="false" />
+        <activity android:name=".CameraReviewActivity" android:exported="true"
+            android:excludeFromRecents="true" android:permission="android.permission.CAMERA">
+            <intent-filter>
+                <action android:name="com.android.camera.action.REVIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" android:host="media" android:mimeType="image/*" />
+                <data android:scheme="content" android:host="media" android:mimeType="video/*" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

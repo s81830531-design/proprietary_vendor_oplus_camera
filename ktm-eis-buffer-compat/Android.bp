@@ -1,0 +1,8 @@
+cc_library_shared {
+    name: "libktm_eis_buffer_compat",
+    device_specific: true,
+    compile_multilib: "64",
+    srcs: ["eis-buffer-compat.cpp"],
+    shared_libs: ["libui", "liblog"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}

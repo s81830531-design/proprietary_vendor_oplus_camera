@@ -1,0 +1,13 @@
+java_library {
+    name: "oplus.camera.wrapper",
+    srcs: [
+        "src/**/*.java",
+    ],
+    installable: true,
+    system_ext_specific: true,
+    platform_apis: true,
+
+    dex_preopt: {
+        enabled: false,
+    },
+}

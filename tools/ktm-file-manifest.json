@@ -1,0 +1,147 @@
+{
+  "odm/etc/camera/CaliData/stereoParams_golden.bin": {
+    "rule": "copy",
+    "stock_sha256": "231b9c8e77dfc58e89baa0f5f42c4d08e789c88f48d0ba4f67103007823723bd",
+    "target_sha256": "231b9c8e77dfc58e89baa0f5f42c4d08e789c88f48d0ba4f67103007823723bd"
+  },
+  "odm/etc/camera/CameraHWConfiguration.config": {
+    "rule": "existing",
+    "stock_sha256": "4cb8b909e74c0655a3a37e76936180392fbde8c830d239c3ccafc69976635710",
+    "target_sha256": "0cca00c552ce879cbf4ca5e2b86003e266778b410dc285fc51a21ef90444eedf"
+  },
+  "odm/etc/camera/config/oplus_camera_config": {
+    "rule": "config",
+    "stock_sha256": "08439935370a77dd5122da2c155eb9c11a2f33c8337a6c7b78d90739ea569542",
+    "target_sha256": "cc690ff4b39270c780d6d171fe3fab3d99a9e24053c3abf5fc355a7323c8b128"
+  },
+  "odm/etc/camera/config/pickref_params.xml": {
+    "rule": "copy",
+    "stock_sha256": "7d917a6f5292e45decf7fd61235368f7308099d53df8055518bf352bec1fa5b4",
+    "target_sha256": "7d917a6f5292e45decf7fd61235368f7308099d53df8055518bf352bec1fa5b4"
+  },
+  "odm/etc/camera/config/sr_params.xml": {
+    "rule": "copy",
+    "stock_sha256": "78a1671829fe41c11967ffe6455eb1a60b1106d00066113b780b084305057e14",
+    "target_sha256": "78a1671829fe41c11967ffe6455eb1a60b1106d00066113b780b084305057e14"
+  },
+  "odm/etc/camera/stereoParams.bin": {
+    "rule": "copy",
+    "stock_sha256": "755e631f6eb9ae783f9a2e86de86185740003f1d396236debeaba7d55e90b88b",
+    "target_sha256": "755e631f6eb9ae783f9a2e86de86185740003f1d396236debeaba7d55e90b88b"
+  },
+  "odm/etc/init/init.camera_process.rc": {
+    "rule": "existing",
+    "stock_sha256": "f0a4f89982a62804ede363108a1542c7843cfdcd7602e8da15d56f46b6b5ad35",
+    "target_sha256": "91f51fe03f4137057e304f551877d90be0ac5a9c43ea6c061699ddf2dd48f8a5"
+  },
+  "odm/etc/init/init.camera_update.rc": {
+    "rule": "existing",
+    "stock_sha256": "9ddaf98076acaf56eb43cd9c01bb91df84a4c559a13a42762f1f9afbc5959fbc",
+    "target_sha256": "688d3215dcbbdc7276b2000bf5fb67511fc0a2c5d96f815984d06c96a88de95a"
+  },
+  "odm/lib64/lib2DSlender.so": {
+    "rule": "existing",
+    "stock_sha256": "b560332525739c50e03e80f7af9a30a07344389874c59246777a2df0b63b8b58",
+    "target_sha256": "92a1f9358fe3d0fdec1b16c5b8379079af27e43b7f7fe94fc5dd9dd2203d66ff"
+  },
+  "odm/lib64/libAlgoProcess.so": {
+    "rule": "existing",
+    "stock_sha256": "e4573ce10a8295339e522b3ec353cb075c456c60bf53c5a6187afd1ad51f992a",
+    "target_sha256": "ad3854f86b06fc4777fad2f018a17bcaa31f8ea17dbc063b19215c9f5d79cebc"
+  },
+  "odm/lib64/libAncHumanSegFigureFusion.so": {
+    "rule": "existing",
+    "stock_sha256": "38e5976dacb8b3efa049f8fef37687b615d3a21efe2b821d8dae995e32ffcd0e",
+    "target_sha256": "5a04c895405f4c59f302dc787a9e80382112fae1f50aba3d3bfd261aa56be649"
+  },
+  "odm/lib64/libEIS.so": {
+    "rule": "existing",
+    "stock_sha256": "e919ee343fceaa0ccf07e37018803f01c777af0df9ec1cb50eff8ed08a964daf",
+    "target_sha256": "793a3864d965f0bd9b54ceba78a86e87d59f768280dfe6baf525aa5be8a0d0cb"
+  },
+  "odm/lib64/libFaceBeautyJni.so": {
+    "rule": "existing",
+    "stock_sha256": "5d243276f3a69cd1155197347b09ae6fe2ad9c6e6679549a2fba32fcfec1b94c",
+    "target_sha256": "491c9581131ddcb2b4aa29b061174f6fb91e77190ca6900813f2298634173769"
+  },
+  "odm/lib64/libHIS.so": {
+    "rule": "existing",
+    "stock_sha256": "94e3f4ccae8093af61f6cfef24fa62140785691925c39272a522f46cbb74da16",
+    "target_sha256": "2fa6990a690408a00e38e98f829e4ec2d7186e5feed1934ed487f9d1aca033d7"
+  },
+  "odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so": {
+    "rule": "existing",
+    "stock_sha256": "fdbe99b5d1b05e2ed5b3cf5b793dcc99bfce7d3e8c2da77a6f8134001b50d8cd",
+    "target_sha256": "2cf194bd392dda54b32fc16411ccc8f8eec817bb5cf0a9250c43ba3adce10d42"
+  },
+  "odm/lib64/libOPAlgoCamAiUnifySkin.so": {
+    "rule": "existing",
+    "stock_sha256": "26f8aa11d5f040f3e7628ca6c825bbbce42e007c162066a4c099643a15f04263",
+    "target_sha256": "f054dae42a819d535691fe37b8e51f8017eaa841f6cf448a6c4d2554ff755413"
+  },
+  "odm/lib64/libOPAlgoCamFaceBeautyCap.so": {
+    "rule": "existing",
+    "stock_sha256": "4cd1a101b53674b653b4bf8365acfdeb47635a96136080eb504c3e608ffc8a90",
+    "target_sha256": "79922aa3546de7bccda8458c568c2447166758665a193122f451728c053ea12a"
+  },
+  "odm/lib64/lib_rectify.so": {
+    "rule": "existing",
+    "stock_sha256": "6b8fe60da5caffad9a1a83a7e0a368db70b9bbde614b5b9be6ec774ebee13178",
+    "target_sha256": "753f2d3780082e40d4e50ddf5363cf5f58d61cc51d24c0aa9d4086cbdd7ec659"
+  },
+  "odm/lib64/libancbase_rt_fusion.so": {
+    "rule": "soname",
+    "stock_sha256": "1aa5b396082987dd463fb21ad2e4f693e23e1aa11253db5778555b53da017cbe",
+    "target_sha256": "adcf9d5eedea589d29c32c81961ae539ffd5774b05b5479069740f7f5c3bf45b"
+  },
+  "odm/lib64/libarcsoft_long_exposure_capture.so": {
+    "rule": "long_exposure",
+    "stock_sha256": "0078f4a1d4f258213ca08ebc96134b6f11bc965704003388a6ed091a0354a947",
+    "target_sha256": "c824b6378e7beafbd99b599361121bb768e1f32e050171593f0e4667811a5e20"
+  },
+  "odm/lib64/libarcsoft_long_exposure_preview.so": {
+    "rule": "soname",
+    "stock_sha256": "5b921c882a6290d74c1b0cdb2699fd92e4ce5b6855c03a3e5b9398111a0686f0",
+    "target_sha256": "43f2ba5c918706e17a208fab76cf3c201e46d0d80d88a602f81cfc899a7e22cf"
+  },
+  "odm/lib64/libarcsoft_videoautozoom.so": {
+    "rule": "soname",
+    "stock_sha256": "f2eb1f1001f74cf396486c461692989ddcaa9e9a45f652aae9e6e1e4b7063202",
+    "target_sha256": "0090f46da24945313780e0bd2337f7fe527f4ae86a6296ad07d56633a3313b75"
+  },
+  "odm/lib64/libsharebuffer_impl.so": {
+    "rule": "existing",
+    "stock_sha256": "167235fdd4b8b40a93829a19370ec283793c1c0dfa50914da0214c0602e543b9",
+    "target_sha256": "ad89c23d8c9a5f4a649e1520748596aefdfeeba59729cb3cc46cf1752692bf54"
+  },
+  "vendor/lib64/camera/components/com.qti.node.dewarp.so": {
+    "rule": "existing",
+    "stock_sha256": "8158ac81e40844aaa4fc3570a7a9ea77d63832efc6608c56a16cf41a12d4143d",
+    "target_sha256": "85cea1720e49b44313c7e9714c6be55db41c90a0da658691dc7b6d711eb70132"
+  },
+  "vendor/lib64/hw/camera.qcom.so": {
+    "rule": "existing",
+    "stock_sha256": "2174f19c53d41278d252f4fdcc6fe9332e599042d573d0de3f32f81340818229",
+    "target_sha256": "6465906357a65e9381205aa8ee01a2dd75f4686e8f550e000321c6c705768dcf"
+  },
+  "vendor/lib64/hw/com.qti.chi.override.so": {
+    "rule": "existing",
+    "stock_sha256": "0d49e6bf8f039a954bc023b09963ab6e1cb8a88730c299f7723e4cc8c46bac86",
+    "target_sha256": "0d26aecf43cf6f03072c3cefb384ef492e62c29b19c01db8a06b171a60d12e83"
+  },
+  "vendor/lib64/libcamximageformatutils.so": {
+    "rule": "existing",
+    "stock_sha256": "65b291555c506514bce981b4740771dcc5e95a71379c60f2e48417f8f442c2e9",
+    "target_sha256": "66768378c4550bb5b97a9591842ab6f151715b5ef701d111f25fd1d1693cb892"
+  },
+  "vendor/lib64/libchifeature2.so": {
+    "rule": "existing",
+    "stock_sha256": "56c234ea8fe47ff46276f4e1c94ea570525e6feab6a5645ef516103c1c86f3f1",
+    "target_sha256": "296791b40cda1ad30038c9b9b0c239553787fe78510f663f5fb1242a0fc3d8b9"
+  },
+  "vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so": {
+    "rule": "existing",
+    "stock_sha256": "1e8083085bca64fd897a838316b00471e84f88fb98be73fda2cc4c719a40d062",
+    "target_sha256": "58d1299e9d851557052ebde584f93325a8f69e52acc5cf5b3770407964f23006"
+  }
+}

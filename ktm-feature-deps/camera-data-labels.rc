@@ -1,0 +1,3 @@
+# Relabel existing processing data after an OTA. Preserve owners and mode bits.
+on post-fs-data
+    restorecon_recursive /data/vendor/camera_process
