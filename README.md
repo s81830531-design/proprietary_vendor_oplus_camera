@@ -14,6 +14,11 @@ remains presigned.
 The target ROM must provide the required camera HAL, vendor libraries, OPlus
 framework interfaces, framework compatibility, permissions and SELinux policy.
 ROM-specific changes are the responsibility of the target ROM maintainer.
+An optional bundled `liboplus-uah-client.so` declares a dependency on
+`vendor.oplus.hardware.urcc-V1-ndk.so`. This prebuilt is not selected by
+the current `camera-minimal.mk`. If selected by another integration, the
+target must provide a compatible URCC interface and service.
+
 The three modules in `compat/` provide the offline metadata, long exposure and
 gallery bridge components. The long-exposure SELinux directory must be included
 by the device configuration where needed.
